@@ -1,0 +1,43 @@
+# 依赖
+node_modules/
+dist/
+
+# ====== 内部资料保护（严禁提交） ======
+# pdfs/ 目录下的所有文件不提交，但保留目录结构
+pdfs/*
+!pdfs/.gitkeep
+# extracted/ 目录下的所有文件不提交，但保留目录结构
+extracted/*
+!extracted/.gitkeep
+# 真实菜谱数据不提交
+data/recipes.json
+src/data/recipes.json
+
+# 环境文件
+.env
+.env.local
+.env.*.local
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/

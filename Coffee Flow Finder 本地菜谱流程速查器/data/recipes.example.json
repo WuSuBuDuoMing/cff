@@ -1,0 +1,1361 @@
+[
+  {
+    "id": "example-espresso",
+    "productName": "经典浓缩咖啡",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["8oz"],
+    "tags": ["浓缩", "意式", "基底"],
+    "ingredients": ["浓缩咖啡豆", "纯净水"],
+    "steps": [
+      {
+        "title": "准备手柄",
+        "content": "取下手柄，用清洁布擦拭粉碗，确保干燥无残留",
+        "notes": ["粉碗必须干燥", "检查冲泡头是否有残留咖啡渣"],
+        "tables": []
+      },
+      {
+        "title": "装粉",
+        "content": "称取 18g 咖啡粉，均匀装入粉碗",
+        "notes": ["中细研磨度，类似食盐颗粒", "粉量误差控制在 ±0.5g"],
+        "tables": []
+      },
+      {
+        "title": "压粉",
+        "content": "使用压粉器均匀压粉，力度约 15kg",
+        "notes": ["压粉面必须平整", "避免倾斜导致萃取不均"],
+        "tables": []
+      },
+      {
+        "title": "萃取",
+        "content": "装上手柄，启动萃取，观察出液状态",
+        "notes": [],
+        "tables": [
+          {
+            "title": "萃取参数",
+            "headers": ["参数", "标准值", "可接受范围"],
+            "rows": [
+              ["萃取时间", "25-30 秒", "20-35 秒"],
+              ["出液量", "36ml", "30-40ml"],
+              ["水温", "92°C", "90-94°C"],
+              ["压力", "9 bar", "8-10 bar"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "出品",
+        "content": "观察油脂层颜色，金黄色为佳，立即出品",
+        "notes": ["好的浓缩应有金黄色 crema", "萃取后 10 秒内出品"],
+        "tables": []
+      }
+    ],
+    "notes": ["萃取时间不足 20 秒说明研磨太粗", "超过 35 秒说明研磨太细", "好的 Espresso 应有金黄色油脂层"],
+    "warnings": ["手柄温度很高，注意防烫", "萃取完成后立即清洁手柄"],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [12]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-americano",
+    "productName": "美式咖啡",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["美式", "黑咖啡", "水"],
+    "ingredients": ["浓缩咖啡", "热水"],
+    "steps": [
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）",
+        "notes": ["使用标准浓缩流程"],
+        "tables": []
+      },
+      {
+        "title": "加热水",
+        "content": "在杯中加入约 200ml 热水（85°C）",
+        "notes": ["先加水再加浓缩可保留更多 crema"],
+        "tables": []
+      },
+      {
+        "title": "倒入浓缩",
+        "content": "将浓缩咖啡缓慢倒入热水中",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "轻轻搅拌一下即可出品",
+        "notes": ["不需要过度搅拌"],
+        "tables": []
+      }
+    ],
+    "notes": ["热美式可先加水后加浓缩", "冰美式先加冰和水再加浓缩", "比例可根据顾客口味微调"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [15]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-latte",
+    "productName": "拿铁咖啡",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["拿铁", "牛奶", "奶咖"],
+    "ingredients": ["浓缩咖啡", "全脂牛奶"],
+    "steps": [
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）倒入杯中",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "准备牛奶",
+        "content": "取约 250ml 全脂牛奶，倒入拉花缸",
+        "notes": ["牛奶温度从冰箱取出约 4°C"],
+        "tables": []
+      },
+      {
+        "title": "打发牛奶",
+        "content": "蒸汽棒打发牛奶至 60-65°C，质地如丝绸",
+        "notes": ["先打发（进气）2-3 秒", "再打绵至温度达标"],
+        "tables": []
+      },
+      {
+        "title": "融合",
+        "content": "将打发好的牛奶从高处倒入浓缩咖啡",
+        "notes": ["先高后低，可做简单拉花"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "控制奶泡厚度约 1cm，出品",
+        "notes": ["拿铁奶泡应比卡布奇诺更薄更细腻"],
+        "tables": []
+      }
+    ],
+    "notes": ["拿铁的奶泡厚度约 1cm", "卡布奇诺的奶泡更厚（约 2cm）", "牛奶温度不宜超过 70°C"],
+    "warnings": ["蒸汽棒使用后必须立即清洁"],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [20]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-iced-americano",
+    "productName": "冰美式",
+    "variant": "冰饮",
+    "category": "咖啡",
+    "cupSize": ["16oz"],
+    "tags": ["冰美式", "冰咖啡", "黑咖啡"],
+    "ingredients": ["浓缩咖啡", "冷水", "冰块"],
+    "steps": [
+      {
+        "title": "加冰",
+        "content": "在大杯中装满冰块（约 200g）",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "加水",
+        "content": "倒入约 200ml 冷水",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "倒入",
+        "content": "将浓缩咖啡缓慢倒入冰水中",
+        "notes": ["从顶部倒入可产生漂亮的渐变效果"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "轻轻搅拌，出品",
+        "notes": [],
+        "tables": []
+      }
+    ],
+    "notes": ["冰量可按顾客要求调整", "部分顾客喜欢加糖浆调味"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [28]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-matcha-latte",
+    "productName": "抹茶拿铁",
+    "variant": "热饮",
+    "category": "茶饮",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["抹茶", "绿茶", "非咖啡"],
+    "ingredients": ["抹茶粉", "全脂牛奶", "热水"],
+    "steps": [
+      {
+        "title": "准备抹茶",
+        "content": "取 3g 抹茶粉放入杯中",
+        "notes": ["使用茶筅或小打蛋器效果更好"],
+        "tables": []
+      },
+      {
+        "title": "化开抹茶",
+        "content": "加入 30ml 80°C 热水，搅拌成糊状",
+        "notes": ["避免使用沸水，会破坏抹茶风味"],
+        "tables": []
+      },
+      {
+        "title": "打发牛奶",
+        "content": "用蒸汽棒打发 250ml 牛奶至 60°C",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "融合",
+        "content": "将打发牛奶倒入抹茶糊中",
+        "notes": ["从高处倒入有助于混合均匀"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "轻轻搅拌至颜色均匀，出品",
+        "notes": ["可撒少量抹茶粉装饰"],
+        "tables": []
+      }
+    ],
+    "notes": ["抹茶拿铁不含咖啡因（含茶氨酸）", "可做冰饮版本：抹茶糊用少量热水化开后加冰和冷牛奶"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [8]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-cold-brew",
+    "productName": "冷萃咖啡",
+    "variant": "冰饮",
+    "category": "咖啡",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["冷萃", "冰滴", "浸泡"],
+    "ingredients": ["粗研磨咖啡粉", "纯净水", "冰块"],
+    "steps": [
+      {
+        "title": "称粉",
+        "content": "称取 50g 粗研磨咖啡粉",
+        "notes": ["研磨度比手冲更粗，类似粗砂糖"],
+        "tables": []
+      },
+      {
+        "title": "浸泡",
+        "content": "加入 600ml 常温纯净水，搅拌均匀",
+        "notes": ["粉水比约 1:12"],
+        "tables": []
+      },
+      {
+        "title": "冷藏",
+        "content": "密封后放入冰箱冷藏 12-24 小时",
+        "notes": ["时间越长风味越浓郁", "超过 24 小时可能过萃"],
+        "tables": [
+          {
+            "title": "冷藏时间与风味",
+            "headers": ["时间", "风味特点"],
+            "rows": [
+              ["12 小时", "轻盈、果酸明显"],
+              ["18 小时", "平衡、甜感突出"],
+              ["24 小时", "浓郁、醇厚"]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "过滤",
+        "content": "用滤纸或滤网过滤咖啡渣",
+        "notes": ["过滤两次可得到更清澈的液体"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "加入冰块和适量水/牛奶稀释后出品",
+        "notes": ["浓缩冷萃可按 1:1 至 1:2 稀释"],
+        "tables": []
+      }
+    ],
+    "notes": ["冷萃咖啡口感顺滑、酸度低", "需要提前一天准备", "制作好的冷萃可在冰箱保存 3-5 天"],
+    "warnings": ["冷藏时间不宜超过 24 小时"],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [35]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-caramel-macchiato",
+    "productName": "焦糖玛奇朵",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["焦糖", "玛奇朵", "甜饮"],
+    "ingredients": ["浓缩咖啡", "全脂牛奶", "香草糖浆", "焦糖酱"],
+    "steps": [
+      {
+        "title": "加糖浆",
+        "content": "在杯底倒入 20ml 香草糖浆",
+        "notes": ["可根据口味调整为 15ml 或 25ml"],
+        "tables": []
+      },
+      {
+        "title": "打发牛奶",
+        "content": "打发约 250ml 牛奶至 60-65°C",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "倒入牛奶",
+        "content": "将打发牛奶倒入杯中",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "加浓缩",
+        "content": "萃取双份浓缩咖啡，从顶部中心倒入",
+        "notes": ["浓缩穿过奶泡层形成渐变"],
+        "tables": []
+      },
+      {
+        "title": "装饰",
+        "content": "在表面交叉淋上焦糖酱网格",
+        "notes": ["用裱花袋或勺子背面画线"],
+        "tables": []
+      }
+    ],
+    "notes": ["Macchiato 意为“标记”", "浓缩咖啡标记在奶泡上是这杯饮品的特点", "焦糖酱装饰是视觉亮点"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [12]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-cappuccino",
+    "productName": "卡布奇诺",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["12oz"],
+    "tags": ["卡布奇诺", "奶泡", "经典"],
+    "ingredients": ["浓缩咖啡", "全脂牛奶", "可可粉"],
+    "steps": [
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）倒入杯中",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "准备牛奶",
+        "content": "取约 180ml 全脂牛奶，倒入拉花缸",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "打发牛奶",
+        "content": "蒸汽棒打发牛奶至 60-65°C，打发时间比拿铁更长",
+        "notes": ["进气时间 4-5 秒，产生更多奶泡"],
+        "tables": []
+      },
+      {
+        "title": "倒入",
+        "content": "将厚奶泡牛奶倒入浓缩咖啡",
+        "notes": ["奶泡厚度约 2cm"],
+        "tables": []
+      },
+      {
+        "title": "装饰",
+        "content": "撒少许可可粉或肉桂粉装饰",
+        "notes": ["可选步骤"],
+        "tables": []
+      }
+    ],
+    "notes": ["卡布奇诺的关键是厚实绵密的奶泡", "传统比例为浓缩:牛奶:奶泡 = 1:1:1"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [22]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-mocha",
+    "productName": "摩卡咖啡",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["摩卡", "巧克力", "可可"],
+    "ingredients": ["浓缩咖啡", "全脂牛奶", "巧克力酱", "奶油"],
+    "steps": [
+      {
+        "title": "加巧克力酱",
+        "content": "在杯底加入 20ml 巧克力酱",
+        "notes": ["使用浓稠型巧克力酱效果更好"],
+        "tables": []
+      },
+      {
+        "title": "加浓缩",
+        "content": "萃取双份浓缩咖啡倒入杯中",
+        "notes": ["趁热搅拌使巧克力酱融化"],
+        "tables": []
+      },
+      {
+        "title": "搅拌",
+        "content": "轻轻搅拌浓缩与巧克力酱至均匀",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "打发牛奶",
+        "content": "打发约 200ml 牛奶至 60-65°C",
+        "notes": ["奶泡厚度介于拿铁和卡布奇诺之间"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "将牛奶倒入杯中，顶部挤上奶油",
+        "notes": ["可再淋少许巧克力酱装饰"],
+        "tables": []
+      }
+    ],
+    "notes": ["巧克力酱用量可根据口味调整", "部分门店使用巧克力粉替代酱料"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [25]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-iced-latte",
+    "productName": "冰拿铁",
+    "variant": "冰饮",
+    "category": "咖啡",
+    "cupSize": ["16oz"],
+    "tags": ["冰拿铁", "冰牛奶", "冰咖啡"],
+    "ingredients": ["浓缩咖啡", "冷牛奶", "冰块"],
+    "steps": [
+      {
+        "title": "加冰",
+        "content": "在大杯中加入冰块至七分满",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "加牛奶",
+        "content": "倒入约 200ml 冷牛奶",
+        "notes": ["可使用全脂或燕麦奶"],
+        "tables": []
+      },
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "倒入浓缩",
+        "content": "将浓缩咖啡从顶部缓慢倒入",
+        "notes": ["可形成漂亮的分层效果"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "交给顾客自行搅拌或附上吸管",
+        "notes": ["建议附长勺或粗吸管"],
+        "tables": []
+      }
+    ],
+    "notes": ["冰拿铁不需要打发牛奶", "如顾客需要加糖浆，在加冰后先加入糖浆再倒牛奶"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [30]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-flat-white",
+    "productName": "馥芮白",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["8oz"],
+    "tags": ["馥芮白", "澳白", "小白"],
+    "ingredients": ["浓缩咖啡", "全脂牛奶"],
+    "steps": [
+      {
+        "title": "萃取 Ristretto",
+        "content": "萃取双份 ristretto（约 30ml，18-20 秒）",
+        "notes": ["比标准浓缩更短更浓"],
+        "tables": []
+      },
+      {
+        "title": "准备牛奶",
+        "content": "取约 160ml 全脂牛奶",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "打发牛奶",
+        "content": "蒸汽棒打发至 60°C，奶泡极薄（约 0.5cm）",
+        "notes": ["几乎不进气，质地如油漆般丝滑"],
+        "tables": []
+      },
+      {
+        "title": "融合",
+        "content": "将微泡牛奶倒入 ristretto 中",
+        "notes": ["奶泡薄到几乎看不出分层"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "可做简单拉花，出品",
+        "notes": ["Flat White 适合做精致拉花"],
+        "tables": []
+      }
+    ],
+    "notes": ["Flat White 起源于澳大利亚/新西兰", "特点是咖啡味浓、奶泡极薄", "比拿铁咖啡味更突出"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [15]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-earl-grey-latte",
+    "productName": "伯爵红茶拿铁",
+    "variant": "热饮",
+    "category": "茶饮",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["伯爵", "红茶", "拿铁", "非咖啡"],
+    "ingredients": ["伯爵红茶包", "全脂牛奶", "香草糖浆"],
+    "steps": [
+      {
+        "title": "泡茶",
+        "content": "用 200ml 90°C 热水冲泡伯爵红茶包，浸泡 3-4 分钟",
+        "notes": ["不要用沸水，会苦涩", "浸泡后取出茶包"],
+        "tables": []
+      },
+      {
+        "title": "加糖浆",
+        "content": "在茶汤中加入 15ml 香草糖浆",
+        "notes": ["可根据口味调整用量"],
+        "tables": []
+      },
+      {
+        "title": "打发牛奶",
+        "content": "打发 200ml 全脂牛奶至 60-65°C",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "融合出品",
+        "content": "将打发牛奶倒入茶汤中，轻轻搅拌",
+        "notes": ["可撒少量伯爵茶叶碎装饰"],
+        "tables": []
+      }
+    ],
+    "notes": ["伯爵红茶含佛手柑香料，风味独特", "可做冰饮版本"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例茶饮手册.pdf",
+      "pages": [5]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-honey-grapefruit-tea",
+    "productName": "蜂蜜柚子茶",
+    "variant": "热饮",
+    "category": "茶饮",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["蜂蜜", "柚子", "果茶", "非咖啡"],
+    "ingredients": ["柚子酱", "蜂蜜", "热水", "柠檬片"],
+    "steps": [
+      {
+        "title": "加柚子酱",
+        "content": "在杯底加入 30g 柚子酱",
+        "notes": ["使用含果肉的柚子酱口感更好"],
+        "tables": []
+      },
+      {
+        "title": "加蜂蜜",
+        "content": "加入 10g 蜂蜜",
+        "notes": ["可根据口味增减"],
+        "tables": []
+      },
+      {
+        "title": "注水",
+        "content": "加入 300ml 热水（80°C），搅拌均匀",
+        "notes": ["水温不宜过高，会破坏蜂蜜营养"],
+        "tables": []
+      },
+      {
+        "title": "装饰出品",
+        "content": "放入一片新鲜柠檬装饰，出品",
+        "notes": ["可附上长勺方便搅拌"],
+        "tables": []
+      }
+    ],
+    "notes": ["冰饮版本：先用少量热水化开柚子酱，再加冰和冷水", "蜂蜜用量可根据顾客甜度偏好调整"],
+    "warnings": ["蜂蜜不宜用超过 60°C 的水冲泡"],
+    "source": {
+      "pdf": "示例茶饮手册.pdf",
+      "pages": [10]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-avocado-toast",
+    "productName": "牛油果吐司",
+    "variant": "常温",
+    "category": "餐食",
+    "cupSize": [],
+    "tags": ["牛油果", "吐司", "早餐", "轻食"],
+    "ingredients": ["全麦吐司", "牛油果", "海盐", "黑胡椒", "小番茄", "橄榄油"],
+    "steps": [
+      {
+        "title": "烤吐司",
+        "content": "将全麦吐司放入烤面包机，烤至表面金黄酥脆",
+        "notes": ["约 2-3 分钟，根据面包机调整"],
+        "tables": []
+      },
+      {
+        "title": "准备牛油果",
+        "content": "取半个成熟牛油果，去皮去核，用叉子压成泥",
+        "notes": ["牛油果要选熟透的，按压微软为佳", "可保留少许颗粒增加口感"],
+        "tables": []
+      },
+      {
+        "title": "调味",
+        "content": "在牛油果泥中加入少许海盐和黑胡椒",
+        "notes": ["轻轻搅拌即可"],
+        "tables": []
+      },
+      {
+        "title": "组装",
+        "content": "将牛油果泥均匀涂抹在烤好的吐司上",
+        "notes": ["涂抹厚度约 1cm"],
+        "tables": []
+      },
+      {
+        "title": "装饰出品",
+        "content": "放上切半的小番茄，淋少许橄榄油，出品",
+        "notes": ["可加几片薄荷叶增加色彩"],
+        "tables": []
+      }
+    ],
+    "notes": ["牛油果氧化变色很快，制作完成后尽快出品", "可加水波蛋升级为牛油果水波蛋吐司"],
+    "warnings": ["牛油果过敏者注意提醒"],
+    "source": {
+      "pdf": "示例餐食手册.pdf",
+      "pages": [3]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-mango-smoothie",
+    "productName": "芒果冰沙",
+    "variant": "冰饮",
+    "category": "其他",
+    "cupSize": ["16oz"],
+    "tags": ["芒果", "冰沙", "水果", "非咖啡"],
+    "ingredients": ["芒果果肉", "冰块", "牛奶", "糖浆"],
+    "steps": [
+      {
+        "title": "准备原料",
+        "content": "称取 150g 新鲜芒果果肉（或冷冻芒果块）",
+        "notes": ["新鲜芒果需提前冷藏", "冷冻芒果可直接使用"],
+        "tables": []
+      },
+      {
+        "title": "加冰",
+        "content": "在搅拌机中加入 150g 冰块",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "加芒果和牛奶",
+        "content": "加入芒果果肉、100ml 牛奶、15ml 糖浆",
+        "notes": ["糖浆可根据芒果甜度调整"],
+        "tables": []
+      },
+      {
+        "title": "搅拌",
+        "content": "高速搅拌 30-40 秒至顺滑无冰渣",
+        "notes": ["搅拌时间不够会有冰块颗粒"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "倒入杯中，可放一片芒果装饰",
+        "notes": ["附上粗吸管"],
+        "tables": []
+      }
+    ],
+    "notes": ["芒果过敏者需提醒", "可用其他水果替换（草莓、蓝莓等）"],
+    "warnings": ["搅拌机使用后立即清洗"],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [25]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-iced-black-tea-latte",
+    "productName": "冰红茶拿铁",
+    "variant": "冰饮",
+    "category": "茶饮",
+    "cupSize": ["16oz"],
+    "tags": ["红茶", "冰拿铁", "奶茶", "非咖啡"],
+    "ingredients": ["红茶包", "冷牛奶", "冰块", "糖浆"],
+    "steps": [
+      {
+        "title": "泡茶",
+        "content": "用 150ml 90°C 热水冲泡红茶包，浸泡 4-5 分钟",
+        "notes": ["比热饮版本泡更浓", "浸泡后取出茶包冷却"],
+        "tables": []
+      },
+      {
+        "title": "冷却",
+        "content": "将茶汤放入冰箱冷却或加入冰块快速降温",
+        "notes": ["快速降温可加少量冰块，但会稀释"],
+        "tables": []
+      },
+      {
+        "title": "装杯",
+        "content": "在大杯中加冰块至七分满，倒入冷牛奶",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "融合",
+        "content": "将冷却的红茶倒入牛奶中，加 15ml 糖浆",
+        "notes": ["可形成漂亮的渐变分层"],
+        "tables": []
+      }
+    ],
+    "notes": ["冰红茶拿铁口感清爽", "可使用阿萨姆或锡兰红茶"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例茶饮手册.pdf",
+      "pages": [15]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-hot-chocolate",
+    "productName": "热巧克力",
+    "variant": "热饮",
+    "category": "其他",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["巧克力", "可可", "非咖啡", "甜饮"],
+    "ingredients": ["巧克力酱", "全脂牛奶", "可可粉", "奶油"],
+    "steps": [
+      {
+        "title": "加巧克力酱",
+        "content": "在杯底加入 25ml 巧克力酱和 5g 可可粉",
+        "notes": ["使用浓稠型巧克力酱口感更好"],
+        "tables": []
+      },
+      {
+        "title": "加热牛奶",
+        "content": "将 300ml 全脂牛奶用蒸汽棒加热至 65°C",
+        "notes": ["不需要打出奶泡，只需加热"],
+        "tables": []
+      },
+      {
+        "title": "融合搅拌",
+        "content": "将热牛奶缓慢倒入杯中，充分搅拌至巧克力酱完全融化",
+        "notes": ["搅拌至少 15 秒确保均匀"],
+        "tables": []
+      },
+      {
+        "title": "装饰出品",
+        "content": "顶部挤上奶油，撒少许可可粉装饰",
+        "notes": ["可加棉花糖作为升级选项"],
+        "tables": []
+      }
+    ],
+    "notes": ["不含咖啡因，适合儿童", "可用燕麦奶替代", "冬季热卖产品"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [30]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-iced-matcha-latte",
+    "productName": "冰抹茶拿铁",
+    "variant": "冰饮",
+    "category": "茶饮",
+    "cupSize": ["16oz"],
+    "tags": ["抹茶", "冰拿铁", "非咖啡"],
+    "ingredients": ["抹茶粉", "冷牛奶", "冰块", "糖浆"],
+    "steps": [
+      {
+        "title": "准备抹茶",
+        "content": "取 4g 抹茶粉放入小碗",
+        "notes": ["冰饮版本比热饮多 1g 粉"],
+        "tables": []
+      },
+      {
+        "title": "化开抹茶",
+        "content": "加入 40ml 80°C 热水，用茶筅搅拌至无结块",
+        "notes": ["先少水化开再补，避免结块"],
+        "tables": []
+      },
+      {
+        "title": "装杯",
+        "content": "大杯中加入冰块至七分满，倒入 200ml 冷牛奶",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "融合",
+        "content": "将抹茶液从顶部倒入，加 15ml 糖浆",
+        "notes": ["先不搅拌，可呈现渐变效果"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "附上长勺或吸管，交给顾客自行搅拌",
+        "notes": [],
+        "tables": []
+      }
+    ],
+    "notes": ["冰抹茶拿铁视觉效果出色", "抹茶粉需要完全化开才能口感好"],
+    "warnings": ["抹茶粉开封后需密封冷藏保存"],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [18]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-chicken-sandwich",
+    "productName": "鸡肉三明治",
+    "variant": "常温",
+    "category": "餐食",
+    "cupSize": [],
+    "tags": ["鸡肉", "三明治", "午餐", "轻食"],
+    "ingredients": ["全麦面包", "鸡胸肉", "生菜", "番茄", "蛋黄酱", "黑胡椒"],
+    "steps": [
+      {
+        "title": "准备面包",
+        "content": "取两片全麦面包，放入烤面包机略烤至微黄",
+        "notes": ["不需要烤太焦"],
+        "tables": []
+      },
+      {
+        "title": "处理鸡肉",
+        "content": "将提前煮好的鸡胸肉切薄片（约 100g）",
+        "notes": ["鸡胸肉需提前煮熟并冷藏", "切片厚度约 5mm"],
+        "tables": []
+      },
+      {
+        "title": "准备蔬菜",
+        "content": "生菜洗净撕成适口大小，番茄切薄片",
+        "notes": ["番茄片不要太厚，避免水分过多"],
+        "tables": []
+      },
+      {
+        "title": "组装",
+        "content": "面包上涂蛋黄酱，依次铺生菜、鸡肉片、番茄片",
+        "notes": ["蛋黄酱不要涂太多"],
+        "tables": []
+      },
+      {
+        "title": "切半出品",
+        "content": "盖上另一片面包，对角切半，出品",
+        "notes": ["可用竹签固定，配薯片或沙拉"],
+        "tables": []
+      }
+    ],
+    "notes": ["鸡肉需提前一天准备", "可升级为加牛油果版本", "素食版可用豆腐替代鸡肉"],
+    "warnings": ["注意鸡肉过敏和鸡肉新鲜度"],
+    "source": {
+      "pdf": "示例餐食手册.pdf",
+      "pages": [8]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-fruit-tea",
+    "productName": "满杯水果茶",
+    "variant": "冰饮",
+    "category": "茶饮",
+    "cupSize": ["16oz"],
+    "tags": ["水果茶", "百香果", "柠檬", "非咖啡"],
+    "ingredients": ["茉莉绿茶", "百香果", "柠檬", "橙子", "西瓜", "糖浆", "冰块"],
+    "steps": [
+      {
+        "title": "泡茶",
+        "content": "用 200ml 85°C 热水冲泡茉莉绿茶，浸泡 3 分钟后冷却",
+        "notes": ["茶汤要冷却后再用，避免水果变味"],
+        "tables": []
+      },
+      {
+        "title": "准备水果",
+        "content": "柠檬切片、橙子切块、西瓜切小块、百香果取果肉",
+        "notes": ["水果切块大小适中，可直接食用"],
+        "tables": []
+      },
+      {
+        "title": "装杯",
+        "content": "大杯中放入冰块和切好的水果，倒入茶汤",
+        "notes": ["先放水果再加冰，视觉效果更好"],
+        "tables": []
+      },
+      {
+        "title": "调味出品",
+        "content": "加入 20ml 糖浆和百香果肉，搅拌后出品",
+        "notes": ["附粗吸管，方便吸取果肉"],
+        "tables": []
+      }
+    ],
+    "notes": ["水果种类可根据季节调整", "夏季热门产品", "水果需要新鲜当天切配"],
+    "warnings": ["注意水果过敏（特别是芒果）"],
+    "source": {
+      "pdf": "示例茶饮手册.pdf",
+      "pages": [20]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-oat-latte",
+    "productName": "燕麦拿铁",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["燕麦", "植物奶", "拿铁", "素食"],
+    "ingredients": ["浓缩咖啡", "燕麦奶"],
+    "steps": [
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）倒入杯中",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "准备燕麦奶",
+        "content": "取约 250ml 燕麦奶，倒入拉花缸",
+        "notes": ["推荐使用专为咖啡设计的燕麦奶"],
+        "tables": []
+      },
+      {
+        "title": "打发燕麦奶",
+        "content": "蒸汽棒打发至 60°C，进气 3-4 秒",
+        "notes": ["燕麦奶比牛奶更容易起泡", "温度不宜过高，容易分层"],
+        "tables": []
+      },
+      {
+        "title": "融合出品",
+        "content": "将打发燕麦奶倒入浓缩咖啡中",
+        "notes": ["燕麦奶自带甜感，一般不需要额外加糖"],
+        "tables": []
+      }
+    ],
+    "notes": ["乳糖不耐受顾客首选", "燕麦奶自带谷物甜香", "可做冰饮版本"],
+    "warnings": ["注意区分含麸质和无麸质燕麦奶"],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [40]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-iced-oat-latte",
+    "productName": "冰燕麦拿铁",
+    "variant": "冰饮",
+    "category": "咖啡",
+    "cupSize": ["16oz"],
+    "tags": ["燕麦", "冰拿铁", "植物奶", "素食"],
+    "ingredients": ["浓缩咖啡", "燕麦奶", "冰块"],
+    "steps": [
+      {
+        "title": "加冰",
+        "content": "大杯中加入冰块至七分满",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "加燕麦奶",
+        "content": "倒入约 200ml 冷燕麦奶",
+        "notes": ["推荐使用冰咖啡专用燕麦奶"],
+        "tables": []
+      },
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "倒入浓缩",
+        "content": "将浓缩从顶部缓慢倒入",
+        "notes": ["可产生漂亮的渐变效果"],
+        "tables": []
+      }
+    ],
+    "notes": ["乳糖不耐受顾客首选冰饮", "燕麦奶自带甜感，一般不需加糖"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例制作手册.pdf",
+      "pages": [42]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-espresso-con-panna",
+    "productName": "康宝蓝",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["8oz"],
+    "tags": ["康宝蓝", "浓缩", "奶油"],
+    "ingredients": ["浓缩咖啡", "鲜奶油"],
+    "steps": [
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）倒入小杯",
+        "notes": ["使用标准浓缩流程"],
+        "tables": []
+      },
+      {
+        "title": "加奶油",
+        "content": "在浓缩上方挤一团鲜奶油",
+        "notes": ["奶油不要太多，点缀即可", "使用裱花嘴挤出好看的形状"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "立即出品，不搅拌直接饮用",
+        "notes": ["奶油与浓缩分层饮用口感最佳"],
+        "tables": []
+      }
+    ],
+    "notes": ["Con Panna 意大利语意为'配奶油'", "份量小，适合餐后饮用"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [35]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-affogato",
+    "productName": "阿芙佳朵",
+    "variant": "常温",
+    "category": "其他",
+    "cupSize": ["8oz"],
+    "tags": ["阿芙佳朵", "冰淇淋", "甜品", "咖啡"],
+    "ingredients": ["浓缩咖啡", "香草冰淇淋"],
+    "steps": [
+      {
+        "title": "挖冰淇淋",
+        "content": "在玻璃杯中放入 1-2 球香草冰淇淋",
+        "notes": ["使用专用冰淇淋勺", "提前将杯子冷藏效果更好"],
+        "tables": []
+      },
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）",
+        "notes": ["浓缩要趁热倒入"],
+        "tables": []
+      },
+      {
+        "title": "浇淋",
+        "content": "将热浓缩直接浇在冰淇淋上",
+        "notes": ["冷热交替是这道甜品的精华"],
+        "tables": []
+      },
+      {
+        "title": "出品",
+        "content": "立即出品，附上小勺",
+        "notes": ["冰淇淋融化前食用口感最佳"],
+        "tables": []
+      }
+    ],
+    "notes": ["Affogato 意大利语意为'淹没'", "夏季热卖甜品", "可加焦糖酱或巧克力碎装饰"],
+    "warnings": ["浓缩温度很高，杯子可能烫手"],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [38]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-lemon-tea",
+    "productName": "柠檬红茶",
+    "variant": "冰饮",
+    "category": "茶饮",
+    "cupSize": ["16oz"],
+    "tags": ["柠檬", "红茶", "酸甜", "非咖啡"],
+    "ingredients": ["红茶", "柠檬", "糖浆", "冰块"],
+    "steps": [
+      {
+        "title": "泡茶",
+        "content": "用 200ml 95°C 热水冲泡红茶，浸泡 4 分钟",
+        "notes": ["红茶要泡浓一些"],
+        "tables": []
+      },
+      {
+        "title": "准备柠檬",
+        "content": "取 2-3 片新鲜柠檬，轻轻拍打释放香气",
+        "notes": ["拍打柠檬片可释放更多精油香气"],
+        "tables": []
+      },
+      {
+        "title": "装杯",
+        "content": "大杯加冰块至七分满，放入柠檬片",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "加茶和糖浆",
+        "content": "倒入冷却的红茶，加 15ml 糖浆",
+        "notes": ["可按口味调整糖浆量"],
+        "tables": []
+      }
+    ],
+    "notes": ["柠檬不宜泡太久，会变苦", "夏季畅销饮品"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例茶饮手册.pdf",
+      "pages": [25]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-strawberry-smoothie",
+    "productName": "草莓冰沙",
+    "variant": "冰饮",
+    "category": "其他",
+    "cupSize": ["16oz"],
+    "tags": ["草莓", "冰沙", "水果", "非咖啡"],
+    "ingredients": ["草莓", "冰块", "牛奶", "糖浆"],
+    "steps": [
+      {
+        "title": "准备草莓",
+        "content": "取 150g 新鲜草莓，去蒂洗净",
+        "notes": ["冷冻草莓也可直接使用"],
+        "tables": []
+      },
+      {
+        "title": "加冰和牛奶",
+        "content": "搅拌机中加入 150g 冰块和 100ml 牛奶",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "加草莓和糖浆",
+        "content": "加入草莓和 15ml 糖浆",
+        "notes": ["草莓很甜时可减少糖浆"],
+        "tables": []
+      },
+      {
+        "title": "搅拌出品",
+        "content": "高速搅拌 30-40 秒至顺滑，倒入杯中",
+        "notes": ["可放一颗草莓在杯口装饰"],
+        "tables": []
+      }
+    ],
+    "notes": ["草莓季节限定产品", "可搭配奶油升级"],
+    "warnings": ["搅拌机使用后立即清洗"],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [28]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-caesar-salad",
+    "productName": "凯撒沙拉",
+    "variant": "常温",
+    "category": "餐食",
+    "cupSize": [],
+    "tags": ["沙拉", "轻食", "午餐", "健康"],
+    "ingredients": ["罗马生菜", "鸡胸肉", "面包丁", "帕玛森芝士", "凯撒酱"],
+    "steps": [
+      {
+        "title": "准备蔬菜",
+        "content": "罗马生菜洗净沥干，撕成适口大小放入沙拉碗",
+        "notes": ["生菜要充分沥干水分"],
+        "tables": []
+      },
+      {
+        "title": "准备鸡肉",
+        "content": "将提前煎好的鸡胸肉切片（约 80g）",
+        "notes": ["鸡肉需提前煎熟并冷却"],
+        "tables": []
+      },
+      {
+        "title": "组装",
+        "content": "在生菜上铺鸡肉片，撒面包丁和帕玛森芝士碎",
+        "notes": ["面包丁可提前烤制"],
+        "tables": []
+      },
+      {
+        "title": "淋酱出品",
+        "content": "淋上凯撒酱，轻轻翻拌后出品",
+        "notes": ["酱不要太多，约 30ml"],
+        "tables": []
+      }
+    ],
+    "notes": ["可加水波蛋升级为凯撒蛋沙拉", "素食版去掉鸡肉，加牛油果"],
+    "warnings": ["注意帕玛森芝士过敏"],
+    "source": {
+      "pdf": "示例餐食手册.pdf",
+      "pages": [12]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-french-toast",
+    "productName": "法式吐司",
+    "variant": "常温",
+    "category": "餐食",
+    "cupSize": [],
+    "tags": ["吐司", "甜品", "早午餐", "法式"],
+    "ingredients": ["厚切吐司", "鸡蛋", "牛奶", "黄油", "枫糖浆", "水果"],
+    "steps": [
+      {
+        "title": "准备蛋液",
+        "content": "将 2 个鸡蛋和 100ml 牛奶搅拌均匀",
+        "notes": ["可加少许肉桂粉增加风味"],
+        "tables": []
+      },
+      {
+        "title": "浸泡吐司",
+        "content": "将厚切吐司两面充分浸泡蛋液，约 10 秒每面",
+        "notes": ["不要泡太久，会变软烂"],
+        "tables": []
+      },
+      {
+        "title": "煎制",
+        "content": "平底锅中火加热黄油，放入吐司煎至两面金黄",
+        "notes": ["每面约 2-3 分钟", "黄油起泡时放入吐司"],
+        "tables": []
+      },
+      {
+        "title": "装饰出品",
+        "content": "淋上枫糖浆，放上新鲜水果和一小块黄油",
+        "notes": ["可搭配蓝莓、香蕉、草莓"],
+        "tables": []
+      }
+    ],
+    "notes": ["使用隔夜吐司效果更好", "周末早午餐热卖产品"],
+    "warnings": ["注意鸡蛋过敏"],
+    "source": {
+      "pdf": "示例餐食手册.pdf",
+      "pages": [15]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-chai-latte",
+    "productName": "印度奶茶拿铁",
+    "variant": "热饮",
+    "category": "茶饮",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["印度奶茶", "香料", "肉桂", "非咖啡"],
+    "ingredients": ["印度奶茶浓缩", "全脂牛奶", "蜂蜜"],
+    "steps": [
+      {
+        "title": "准备茶底",
+        "content": "取 60ml 印度奶茶浓缩液倒入杯中",
+        "notes": ["浓缩液需提前煮好或使用现成产品"],
+        "tables": []
+      },
+      {
+        "title": "打发牛奶",
+        "content": "打发 250ml 全脂牛奶至 60-65°C",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "融合",
+        "content": "将打发牛奶倒入茶底中",
+        "notes": ["可加 10ml 蜂蜜增加甜度"],
+        "tables": []
+      },
+      {
+        "title": "装饰出品",
+        "content": "撒少许肉桂粉或肉豆蔻粉装饰",
+        "notes": ["可选装饰"],
+        "tables": []
+      }
+    ],
+    "notes": ["Chai 意为'茶'，是印度传统饮品", "含肉桂、豆蔻、丁香等香料", "可做冰饮版本"],
+    "warnings": ["注意香料过敏"],
+    "source": {
+      "pdf": "示例茶饮手册.pdf",
+      "pages": [30]
+    },
+    "updatedAt": "2024-01-15"
+  },
+  {
+    "id": "example-dirty-chai",
+    "productName": "脏脏奶茶拿铁",
+    "variant": "热饮",
+    "category": "咖啡",
+    "cupSize": ["12oz", "16oz"],
+    "tags": ["脏脏茶", "印度奶茶", "浓缩", "混合"],
+    "ingredients": ["印度奶茶浓缩", "浓缩咖啡", "全脂牛奶"],
+    "steps": [
+      {
+        "title": "加茶底",
+        "content": "杯中倒入 60ml 印度奶茶浓缩液",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "萃取浓缩",
+        "content": "萃取双份浓缩咖啡（约 36ml）倒入杯中",
+        "notes": ["浓缩与茶底混合形成'脏脏'效果"],
+        "tables": []
+      },
+      {
+        "title": "打发牛奶",
+        "content": "打发 200ml 全脂牛奶至 60°C",
+        "notes": [],
+        "tables": []
+      },
+      {
+        "title": "融合出品",
+        "content": "将打发牛奶倒入杯中，可撒肉桂粉装饰",
+        "notes": ["不需要搅拌，保持分层效果"],
+        "tables": []
+      }
+    ],
+    "notes": ["Dirty Chai = Chai Latte + Espresso", "含咖啡因，注意提醒顾客", "风味层次丰富"],
+    "warnings": [],
+    "source": {
+      "pdf": "示例特调手册.pdf",
+      "pages": [40]
+    },
+    "updatedAt": "2024-01-15"
+  }
+]

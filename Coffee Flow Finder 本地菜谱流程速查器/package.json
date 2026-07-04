@@ -1,0 +1,27 @@
+{
+  "name": "coffee-flow-finder",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node -r ./scripts/spawn-patch.cjs node_modules/vite/bin/vite.js build",
+    "build:direct": "vite build",
+    "preview": "vite preview",
+    "validate": "set PYTHONIOENCODING=utf-8 && python scripts/validate-recipes.py",
+    "extract": "set PYTHONIOENCODING=utf-8 && python scripts/extract-pdf-text.py",
+    "normalize": "set PYTHONIOENCODING=utf-8 && python scripts/normalize-recipes.py",
+    "setup:data": "node -e \"require('fs').copyFileSync('data/recipes.example.json','src/data/recipes.json')\""
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.1.0"
+  }
+}
